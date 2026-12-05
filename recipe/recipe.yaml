@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: rabbitpy
-  version: "3.0.2"
+  version: "4.0.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/rabbitpy-${{ version }}.tar.gz
-  sha256: 9322a1e82b4d3d1afc21a617ce0b1e86b921174328735e7d54abc9525805ae5c
+  sha256: 6a0a2ab40122953056cfd5375f6bbd8f8208a734d1c31ded5fb0e1225c793a87
 
 build:
   number: 0
